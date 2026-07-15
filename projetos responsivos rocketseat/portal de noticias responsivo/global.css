@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color-primary);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+:root {
+    --brand-color-light: #60A5FA;
+    --brand-color-dark: #1D4ED8;
+    --bg-color: #0F172A;
+    --stroke-color: #1E293B;
+    --text-color-primary: #F1F5Ff;
+    --text-color-secondary: #CBD5E1;
+
+    --ff-archivo: "Archivo", sans-serif;
+
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-xl: 1.25rem;
+    --px-lg: 1rem;
+}

@@ -1,0 +1,104 @@
+/* Configuração Padrão (Mobile First - Celular) */
+.grid-template {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-inline: 1rem;
+    margin-top: 2rem;
+}
+
+.grid-template article {
+    position: relative;
+    /* Necessário para o texto flutuar sobre a imagem */
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    /* Mantém uma proporção bonita no celular */
+}
+
+/* Deixa a imagem cobrindo todo o card */
+.grid-template img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.grid-template article:first-child {
+    aspect-ratio: 3 / 4;
+}
+
+/* Caixa de texto por cima da imagem */
+.card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    /* Cria um fundo escuro suave para o texto ficar legível */
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: flex-end;
+    height: 60%;
+}
+
+/* Estilo da Tag Azul (ex: ROBÓTICA) */
+.tag {
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    width: fit-content;
+    text-transform: uppercase;
+}
+
+/* Títulos das notícias */
+.grid-template h2 {
+    font-family: var(--ff-archivo);
+    font-size: var(--fs-xl);
+    color: white;
+    line-height: 1.3;
+}
+
+.big-image,
+.small-image {
+    width: 100%;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+@media(width>=80em) {
+    .main {
+        grid-area: main;
+    }
+
+    .card2 {
+        grid-area: card2;
+    }
+
+    .card3 {
+        grid-area: card3;
+    }
+
+    .card4 {
+        grid-area: card4;
+    }
+
+    .card5 {
+        grid-area: card5;
+    }
+
+    .grid-template article {
+        aspect-ratio: auto;
+        /* Desativa a proporção do celular para usar a altura do grid */
+    }
+
+}

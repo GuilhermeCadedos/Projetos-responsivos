@@ -1,0 +1,45 @@
+footer {
+    margin-top: 1.5rem;
+
+}
+
+.footer-politicas>h2 {
+    color: var(--text-color-secondary);
+    margin-left: 2rem;
+    text-align: center;
+    margin-inline: 1rem;
+}
+
+.politicas h2 {
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    margin-inline: 1rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.politicas>h2 {
+    margin-left: 1.5rem;
+}
+
+@media(width >=80em) {
+    .footer-politicas>h2 {
+        margin-left: 1.6rem;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .footer-politicas {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .politicas {
+        margin-left: auto;
+    }
+
+
+}

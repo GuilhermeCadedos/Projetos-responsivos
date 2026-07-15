@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Asap:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&family=Leckerli+One&family=Maven+Pro:wght@400..900&family=Momo+Trust+Display&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Asap:ital,wght@0,100..900;1,100..900&family=Baloo+2:wght@400..800&family=Inconsolata:wght@200..900&family=Leckerli+One&family=Maven+Pro:wght@400..900&family=Momo+Trust+Display&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Asap:ital,wght@0,100..900;1,100..900&family=Baloo+2:wght@400..800&family=Inconsolata:wght@200..900&family=Leckerli+One&family=Maven+Pro:wght@400..900&family=Momo+Trust+Display&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+    <title>Estrelas do Amanhã</title>
+  </head>
+  <body>
+    <div class="cartao">
+    <section class="container ">
+        <div class=" gap-1 justify-center flex align-center py-1-5">
+          <img src="./assets/icone_estrela.svg" alt="">
+          <h1>Estrelas do Amanhã</h1>
+        </div>
+        <div class="logo">
+           <img class="img-logo" src="./assets/logo.svg" alt="">
+        </div>
+    </section>
+    </div>
+
+    <div>
+      <section class="container">
+          <div class="voltar flex align-center gap-05 py-1-5">
+            <img src="./assets/arrow-left-02 (1).svg" alt="">
+            <h3 class="text-secondary">Voltar</h3>
+          </div>
+
+          <div class="texto-form py-1-5">
+            <h1 class="text-primary mg-btm" >Formulário de matrícula</h1>
+            <p class="text-secondary text-sx">Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
+          </div>
+      </section>
+    </div>
+
+    <form class="grid gap-2 py-1-5 container info-crianca">
+
+  <fieldset class="grid gap-1-5">
+    <h2>Informações da criança</h2>
+
+    <!-- Nome -->
+    <div class="form-field mg-125 ">
+      <label for="child-name">
+        Nome completo
+      </label>
+
+      <input
+        class="input-base" required
+        type="text"
+        id="child-name"
+        name="child-name"
+        placeholder="Qual o nome da criança?"
+      >
+
+    
+    </div>
+
+    <!-- Data de nascimento -->
+    <div class="form-field mg-125 ">
+      <label for="birth-date">
+        Data de nascimento
+      </label>
+
+      <input
+        class="input-base"
+        type="date"
+        id="birth-date"
+        name="birth-date"
+      >
+
+   
+    </div>
+
+    <!-- Sexo -->
+    <div class="form-field mg-125 ">
+      <label for="gender">
+        Sexo
+      </label>
+
+      <select
+        class="input-base"
+        id="gender"
+        name="gender"
+      >
+        <option value="" selected disabled>
+          Selecione
+        </option>
+
+        <option value="female">
+          Feminino
+        </option>
+
+        <option value="male">
+          Masculino
+        </option>
+
+        <option value="other">
+          Outro
+        </option>
+      </select>
+
+    
+    </div>
+
+    <!-- Informações médicas -->
+    <div class="form-field mg-125">
+      <label for="medical-information">
+        Informações médicas
+      </label>
+
+      <textarea
+        class="input-base textarea-base"
+        id="medical-information"
+        name="medical-information"
+        placeholder="Ela tem alergia a glúten"
+        rows="4"
+      ></textarea>
+    </div>
+
+    <!-- Certidão -->
+    <div class="form-field mg-125">
+     <div class="form-field">
+
+    <label for="birth-certificate">
+        Certidão de nascimento
+    </label>
+
+    <label class="upload-area" for="birth-certificate">
+
+        <input
+            class="sr-only"
+            type="file"
+            id="birth-certificate"
+            name="birth-certificate"
+        >
+
+        <img
+            class="upload-icon"
+            src="./assets/cloud-upload (1).svg"
+            alt=""
+        >
+
+        <span class="upload-text">
+            Clique aqui para selecionar arquivos
+        </span>
+
+    </label>
+
+</div>
+  
+<div class="endereco">
+
+   <h2>Endereço residencial</h2>
+
+    <!-- Nome -->
+    <div class="form-field mg-125">
+      <label for="cep">
+        CEP
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="cep"
+        name="cep"
+        placeholder="Digite seu CEP: "
+      >
+
+     
+    </div>
+
+     <div class="form-field mg-125 ">
+      <label for="Rua">
+        Rua
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="rua"
+        name="rua"
+        placeholder="Rua das Flores"
+      >
+
+     
+    </div>
+    
+     <div class="form-field mg-125 rua">
+      <label for="numero-rua">
+        Número
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="numero-rua"
+        name="numero-rua"
+        placeholder="Informe o numero da sua rua: "
+      >
+
+     
+    </div>
+    
+     <div class="form-field mg-125 cidade">
+      <label for="cidade">
+        Cidade
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="cidade"
+        name="cidade"
+        placeholder="Infome sua cidade: "
+      >
+
+    
+    </div>
+    
+     <div class="form-field mg-125 estado">
+      <label for="estado">
+        Estado
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="estado"
+        name="estado"
+        placeholder="Informe seu estado: "
+      >
+
+   
+    </div>
+
+
+    <div class="inf-responsavel">
+       <h2>Informações do responsavel</h2>
+
+    <!-- Nome -->
+    <div class="form-field mg-125">
+      <label for="nome-respo">
+        Nome do Responsável
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="nome-respo"
+        name="nome-respo"
+        placeholder="Digite o nome do responsavel "
+      >
+      <span class="text-tertiary">
+        Principal responsável legal e contato de emergência
+      </span>
+     
+    </div>
+
+     <div class="form-field mg-125 ">
+      <label for="tel-respo">
+        Telefone
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="tel-respo"
+        name="tel-respo"
+        placeholder="Telefone: "
+      >
+
+     
+    </div>
+    
+     <div class="form-field mg-125 rua has-error">
+      <label for="email-respo">
+        E-mail
+      </label>
+
+      <input
+        class="input-base" 
+        type="text"
+        id="email-respo"
+        name="email-respo"
+        placeholder="E-mail:  "
+      >
+
+      <div class="error-message">
+        <img src="./assets/alert-circle (1).svg" alt="">
+        <span>Insira um e-mail válido</span>
+      </div>
+    </div>
+    </div>
+    
+</div>
+
+ <div class="opcoes-matricula">
+
+    <h2>Opções de matrícula</h2>
+
+    <div class="form-field">
+
+        <span>
+            Selecione o turno de estudo
+        </span>
+
+        <div class="turnos flex gap-1">
+
+            <label for="manha" class="manha option-card">
+
+                <input
+                   class="option-input"
+                   id="manha"
+                   type="radio"
+                   name="turno"
+                   value="manha"
+                >
+
+                <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+                <img
+                    class="option-icon"
+                    src="./assets/sun-cloud-02 (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Manhã
+                </span>
+
+            </label>
+
+            <label for="tarde" class="tarde option-card">
+
+                <input
+                    class="option-input"
+                    id="tarde"
+                    type="radio"
+                    name="turno"
+                    value="tarde"
+                >
+
+                  <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+
+                <img
+                    class="option-icon"
+                    src="./assets/sun-02 (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Tarde
+                </span>
+
+            </label>
+
+        </div>
+
+        <span class="escolha-esporte">
+          Em qual esporte você gostaria de inscrever seu filho?
+        </span>
+
+        <div class="modalidade  turnos ">
+          
+            <label for="futebol" class="futebol option-card">
+
+                <input
+                   class="option-input"
+                   id="futebol"
+                   type="radio"
+                   name="futebol"
+                   value="futebol"
+                >
+
+                <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+                <img
+                    class="option-icon"
+                    src="./assets/football (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Futebol
+                </span>
+
+            </label>
+
+            <label for="basquete" class="basquete option-card">
+
+                <input
+                    class="option-input"
+                    id="basquete"
+                    type="radio"
+                    name="basquete"
+                    value="basquete"
+                >
+
+                  <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+
+                <img
+                    class="option-icon"
+                    src="./assets/basketball-02 (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Basquete
+                </span>
+
+            </label>
+             <label for="natacao" class="natacao option-card">
+
+                <input
+                   class="option-input"
+                   id="natacao"
+                   type="radio"
+                   name="natacao"
+                   value="natacao"
+                >
+
+                <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+                <img
+                    class="option-icon"
+                    src="./assets/swimming (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Natação
+                </span>
+
+            </label>
+
+            <label for="yoga" class="yoga option-card">
+
+                <input
+                    class="option-input"
+                    id="yoga"
+                    type="radio"
+                    name="yoga"
+                    value="yoga"
+                >
+
+                  <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+
+                <img
+                    class="option-icon"
+                    src="./assets/yoga-02 (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Yoga
+                </span>
+
+            </label>
+             <label for="voley" class="voley option-card">
+
+                <input
+                   class="option-input"
+                   id="voley"
+                   type="radio"
+                   name="voley"
+                   value="voley"
+                >
+
+                <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+                <img
+                    class="option-icon"
+                    src="./assets/volleyball (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Voley
+                </span>
+
+            </label>
+
+            <label for="box" class="box option-card">
+
+                <input
+                    class="option-input"
+                    id="box"
+                    type="radio"
+                    name="box"
+                    value="box"
+                >
+
+                  <span class="option-check">
+                   <img
+                      src="./assets/checkmark-circle-01.svg"
+                      alt=""
+                    >
+                 </span>
+
+
+                <img
+                    class="option-icon"
+                    src="./assets/boxing-glove-01 (1).svg"
+                    alt=""
+                >
+
+                <span class="option-text">
+                    Boxing
+                </span>
+
+            </label>
+
+        </div>
+
+        <div class="termo">
+          <label class="aceite-termo" for="aceite-termo">
+            <input type="checkbox" name="aceite-termo"
+            id="aceite-termo" class="termo-check">
+            <span class="opcao-ac">
+              <img src="./assets/checkmark-circle-01.svg" alt="">
+            </span>
+
+        <p class="termo-text">
+            Eu concordo com os
+            <span class="text-highlight">Termos de Uso</span>
+            e a
+            <span class="text-highlight">Política de Privacidade</span> da escola Estrela do Amanhã. .
+        </p>
+      </label>
+        </div>
+
+        <div class="botoes">
+          <h2 class="salvar" >Salvar Respostas</h2>
+          <h2 class="matricula" >Fazer Matrícula</h2>
+        </div>
+
+    </div>
+
+</div>
+</fieldset>
+</form>
+  </body>
+</html>

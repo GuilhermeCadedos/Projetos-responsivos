@@ -1,0 +1,255 @@
+.texto-form h1 {
+    font-size: 1.5rem;
+    font-family: var(--font-body);
+}
+
+.texto-form p {
+    font-size: var(--body-size-md);
+    font-family: var(--font-body);
+}
+
+.info-crianca h2 {
+    font-size: var(--body-size-md);
+    margin-bottom: 1.25rem;
+}
+
+.info-crianca fieldset {
+    all: unset;
+    display: block;
+}
+
+.info-crianca label {
+    color: var(--text-tertiary);
+}
+
+.form-field placeholder {
+    font-size: 1rem;
+}
+
+.input-base::placeholder {
+    font-size: 0.875rem;
+
+    color: var(--text-tertiary);
+}
+
+.form-field {
+    display: grid;
+    gap: .5rem;
+}
+
+.upload-area {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: .5rem;
+
+    width: 100%;
+    min-height: 10rem;
+
+    border: 2px dashed var(--stroke-default);
+    border-radius: .5rem;
+
+    background: var(--surface-primary);
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.upload-area:hover {
+    border-color: var(--stroke-highlight);
+    background: var(--surface-secondary);
+}
+
+.upload-icon {
+    width: 3rem;
+    height: 3rem;
+}
+
+.upload-text {
+    width: 11rem;
+
+    text-align: center;
+
+    color: var(--text-tertiary);
+
+    font-size: .875rem;
+
+    line-height: 1.4;
+}
+
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+}
+
+.input-base:invalid {
+    border-color: var(--semantic-error);
+}
+
+.input-base:invalid+.error-message {
+    display: flex;
+}
+
+.endereco h2 {
+    margin-top: 3rem;
+}
+
+#estado {
+    background-color: #d6d3d1;
+}
+
+#rua {
+    background-color: #d6d3d1;
+}
+
+#cidade {
+    background-color: #d6d3d1;
+}
+
+#cep::placeholder {
+    color: black;
+}
+
+#numero-rua::placeholder {
+    color: black;
+}
+
+.form-field span {
+    font-family: 'open sans', sans-serif;
+    font-size: 0.9rem;
+}
+
+.turnos {
+    margin-top: 1rem;
+}
+
+.manha input {
+    width: 7rem;
+}
+
+.tarde input {
+    width: 7rem;
+}
+
+.turnos {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.escolha-esporte {
+    margin-top: 1.5rem;
+}
+
+.termo {
+    width: 100%;
+}
+
+.aceite-termo {
+    position: relative;
+    display: flex;
+    gap: .5rem;
+    vertical-align: middle;
+    margin-top: 1.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.termo-check {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.opcao-ac {
+    background-color: var(--surface-primary);
+
+    border: 1px solid var(--stroke-default);
+    border-radius: 25%;
+    width: 2rem;
+    height: 1.25rem;
+}
+
+.opcao-ac img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+.aceite-termo:hover {
+    border-color: var(--stroke-highlight);
+}
+
+.aceite-termo:hover .opcao-ac {
+    border-color: var(--stroke-highlight);
+
+}
+
+.termo-check:checked+.opcao-ac {
+    background-color: transparent;
+    border-color: transparent;
+}
+
+.termo-check:checked+.opcao-ac img {
+    opacity: 1;
+}
+
+.termo-text {
+    font-size: 1rem;
+}
+
+.botoes {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: .25rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.botoes a {
+    font-size: 1rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+.salvar {
+    border: 1px solid var(--text-highlight);
+    padding: 1.5rem;
+    height: 3rem;
+    width: 19rem;
+    border-radius: .35rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-highlight);
+}
+
+.matricula {
+    background-color: var(--text-highlight);
+    border: 1px solid var(--text-highlight);
+    padding: 1.5rem;
+    height: 3rem;
+    width: 19rem;
+    border-radius: .35rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}

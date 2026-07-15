@@ -1,0 +1,33 @@
+ #explorar {
+     align-items: center;
+
+     & img {
+         display: block;
+     }
+
+     & a {
+         text-decoration: none;
+         color: inherit;
+     }
+
+ }
+
+ #explorar a:hover {
+     color: var(--brand-color);
+ }
+
+ #explorar img[src*="MagnifyingGlass"]:hover {
+     filter: invert(53%) sepia(43%) saturate(2956%) hue-rotate(327deg) brightness(96%) contrast(95%);
+     cursor: pointer;
+     /* Adiciona a mãozinha de clique para indicar que é interativo */
+     transition: filter 0.2s ease;
+
+ }
+
+ .nav-informacoes {
+     background-color: var(--surface-color);
+ }
+
+ #explorar img {
+     display: block;
+ }

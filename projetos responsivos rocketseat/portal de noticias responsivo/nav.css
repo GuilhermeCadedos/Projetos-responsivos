@@ -1,0 +1,40 @@
+.menu {
+    margin-right: auto;
+
+}
+
+.buscar {
+    margin-left: auto;
+}
+
+h1 {
+    color: var(--brand-color-light);
+}
+
+.links {
+    margin-top: 2rem;
+}
+
+.links a {
+    color: white;
+    margin: auto;
+}
+
+.navbar {
+    margin-top: 1.5rem;
+}
+
+.links {
+    border-top: 1px solid var(--text-color-secondary);
+    border-bottom: 1px solid var(--text-color-secondary);
+}
+
+.links a {
+    padding: 1rem;
+}
+
+@media (width >=80em) {
+    .links a {
+        padding: 2rem;
+    }
+}

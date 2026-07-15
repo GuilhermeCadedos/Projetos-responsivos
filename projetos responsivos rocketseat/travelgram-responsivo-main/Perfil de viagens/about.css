@@ -1,0 +1,92 @@
+#sobre img:first-child {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+#sobre {
+    background-color: var(--surface-color);
+}
+
+#sobre h1 {
+    font-size: var(--fs-xl);
+    font-weight: bold;
+}
+
+#sobre p {
+    color: var(--text-color-secondary);
+}
+
+#container-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block: 2rem;
+}
+
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.perfil img {
+    width: 7.5rem;
+}
+
+.texto-perfil p {
+    color: var(--text-color-secondary);
+}
+
+.info-perfil {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+
+
+
+
+
+@media (width >=80em) {
+
+    #container-perfil {
+        flex-direction: row;
+        align-items: center;
+        /* Distribui os blocos mandando a info-perfil para o fim (direita) */
+        justify-content: space-between;
+        padding-block: 2.5rem;
+    }
+
+    /* 1. Seleciona a imagem corretamente e impede que ela seja esmagada */
+    .perfil img.img-perfil {
+        width: 11rem;
+        flex-shrink: 0;
+        /* Isso garante que o flexbox NUNCA diminua a foto */
+    }
+
+    /* 2. Mantém a foto e o texto alinhados lado a lado na esquerda */
+    .perfil {
+        flex-direction: row;
+        align-items: center;
+        max-width: 37rem;
+        gap: 1.5rem;
+        /* Espaço controlado entre a foto de 11rem e o texto */
+    }
+
+    /* 3. Ajusta o bloco da direita sem usar margens automáticas exageradas */
+    .info-perfil {
+        width: 17.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        /* Dá um espaçamento vertical idêntico entre os itens de info */
+    }
+}

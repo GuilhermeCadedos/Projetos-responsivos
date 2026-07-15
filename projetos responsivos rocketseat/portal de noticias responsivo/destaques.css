@@ -1,0 +1,102 @@
+.destaques img {
+    width: 5rem;
+    height: 5rem;
+    margin-right: 1rem;
+}
+
+.destaques-direita img {
+    width: 5rem;
+    height: 5rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+
+.destaques-direita {
+    width: 100%;
+    font-family: "archivo";
+    align-items: center;
+}
+
+
+
+.destaques-textos {
+    width: 100%;
+    font-family: "archivo";
+}
+
+.destaques-direita span {
+    display: block;
+    margin-bottom: .5rem;
+    font-size: 0.580rem;
+}
+
+.destaques-direita h2 {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 0.780rem;
+}
+
+
+.destaques-textos span {
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.destaques-textos h2 {
+    display: block;
+    margin-bottom: .25rem;
+    font-size: 1rem;
+}
+
+.destaques-textos p {
+    display: block;
+    margin-bottom: 1.5rem;
+    font-size: 0.7;
+    color: var(--text-color-secondary);
+}
+
+@media(width >=80em) {
+    .destaques-ia {
+        display: grid;
+        grid-template-columns: 1.8fr 1fr;
+        gap: 2.5rem;
+        margin-top: 2.5rem;
+
+    }
+
+    .destaques {
+        flex-direction: row-reverse;
+        align-items: flex-start;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .destaques img {
+        width: 12rem;
+        height: 12rem;
+        margin-bottom: 1rem;
+    }
+
+    .banner {
+        display: block;
+        margin-top: 1.8rem;
+    }
+
+    .destaques-direita {
+        position: relative;
+    }
+
+    .destaques-direita img {
+        display: block;
+        margin-bottom: 2.17rem;
+    }
+
+    .destaques-direita span {
+        position: absolute;
+        top: 0;
+    }
+
+    .destaques-direita h2 {
+        font-size: 1rem;
+    }
+}

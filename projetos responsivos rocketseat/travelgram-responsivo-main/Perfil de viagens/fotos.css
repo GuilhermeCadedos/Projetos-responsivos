@@ -1,0 +1,17 @@
+.fotos {
+    margin-top: 1rem;
+}
+
+.fotos img {
+    width: 100%;
+    display: block;
+}
+
+@media(width >=80em) {
+    .fotos {
+        display: grid;
+        gap: 1.5rem;
+        padding: 2rem;
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

@@ -1,0 +1,12 @@
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.cartao {
+    background-color: #fee7d6;
+}
+
+.img-logo {
+    margin-bottom: 2rem;
+}

@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font: inherit;
+    overflow-y: auto;
+}
+
+body {
+    overflow-y: auto;
+}
+
+
+
+:root {
+    --brand-color: #EF5F4C;
+
+    --ff-pop: "Poppins",
+        sans-serif;
+
+    --bg-color: #FFFFFF;
+    --surface-color: #F5F5F5;
+    --skeleton-color: #D9D9D9;
+    --text-color-primary: #313131;
+    --text-color-secondary: #6C6C6C;
+
+    --fs-xl: 1.5rem;
+    --fs-md: 0.875rem;
+    --fs-sm: 0.75rem;
+
+    --px-base: 2rem;
+    --py-base: 2rem;
+    --py-nav: 1.25rem
+}
+
+html {
+    font-weight: 400;
+    font-family: var(--ff-pop);
+    font-size: var(--fs-md);
+    line-height: 1.7;
+    color: var(--text-color-secondary);
+
+}
+
+
+
+@media(width >=80em) {
+
+    :root {
+
+
+        --fs-xl: 2rem;
+        --fs-md: 0.875rem;
+        --fs-sm: 0.75rem;
+
+        --px-base: 2rem;
+        --py-base: 1.5rem;
+    }
+}
